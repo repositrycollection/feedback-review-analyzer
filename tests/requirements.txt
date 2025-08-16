@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+transformers
+torch
+langdetect
+streamlit
+matplotlib
+pandas
+pytest
